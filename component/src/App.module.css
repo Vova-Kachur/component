@@ -1,0 +1,60 @@
+.product{
+ list-style: none;
+ margin: 0;
+ padding: 0;
+ display: grid;
+ grid-template-columns: repeat(3,1fr);
+ gap: 20px;
+}
+
+.productitem{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: gray;
+}
+.activeitem{
+background-color: green;
+}
+
+.notactive{
+    background-color: red;
+}
+
+.producttitle{
+    
+
+}
+
+.less{
+    color: blue;
+}
+
+.more{
+    color: chartreuse;
+}
+
+.productcategory{
+    color: aqua;
+    font-size: 15px;
+}
+
+.productprice{
+    color: brown;
+    font-size: 18px;
+}
+
+.productrating{
+    color: black;
+    font-size: 20px;
+}
+
+.productinstock{
+    color: blueviolet;
+    font-size: 17px;
+}
+
+.productstatus{
+    color: chocolate;
+    font-size: 22px;
+}
+
